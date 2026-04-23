@@ -1,0 +1,58 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "المدير العام",
+      "phone": "0500000000",
+      "department": "الإدارة",
+      "password": "admin123",
+      "role": "admin",
+      "rank": "مدير نظام",
+      "rankHistory": [
+        {
+          "rank": "مدير نظام",
+          "date": "2026-04-23T06:59:08.118Z",
+          "reason": "تعيين أولي"
+        }
+      ],
+      "permissions": {
+        "attendance": true,
+        "leave": true,
+        "resign": true,
+        "viewHistory": true,
+        "viewStats": true,
+        "viewTeamAttendance": true,
+        "viewTeamRequests": true,
+        "addUsers": true,
+        "editPermissions": true,
+        "viewAllAttendance": true,
+        "processRequests": true,
+        "viewReports": true,
+        "deleteUsers": true,
+        "requestPromotion": false
+      },
+      "createdAt": "2026-04-23T06:59:08.118Z"
+    }
+  ],
+  "sessions": [],
+  "requests": [],
+  "logs": [
+    {
+      "id": 1,
+      "userId": 1,
+      "username": "المدير العام",
+      "action": "login",
+      "timestamp": "2026-04-23T06:59:21.627Z"
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "username": "المدير العام",
+      "action": "login",
+      "timestamp": "2026-04-23T07:01:05.813Z"
+    }
+  ],
+  "promotions": [],
+  "customRoles": {},
+  "meetings": []
+}
